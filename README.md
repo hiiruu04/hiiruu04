@@ -1,5 +1,12 @@
 ## Hi there 👋
+> Learning while living. *Always learning, one line of code at a time*
 
+Currently learning web development. Interested at Software Engineering and AI/ML stuff 
+
+
+
+## Stack:
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
 <!--
 **hiiruu04/hiiruu04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
